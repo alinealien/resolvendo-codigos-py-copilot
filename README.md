@@ -1,85 +1,61 @@
-# Resolvendo Códigos em Python com o Github Copilot
+# 🐍 Resolvendo desafios de código em Python
 
-Olá!! Aqui veremos algumas resoluções de códigos em python utilizando o Github Copilot.
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-Versionamento-181717?style=for-the-badge&logo=github)
+![DIO](https://img.shields.io/badge/DIO-GitHub%20Certification-EC297B?style=for-the-badge)
 
-### Atenção ⚠️ 
+## Sobre o projeto
 
-Não tem acesso ao Github Copilot?! Não tem problema!! 
-Que tal utilizar o [ChatGPT](https://chat.openai.com/) como seu copiloto de estudos ??
+Projeto desenvolvido durante a **Formação GitHub Certification da DIO**, no laboratório de resolução de algoritmos em Python com auxílio de inteligência artificial.
 
-## 1 - Concatenando Dados 🐾
+O objetivo é consolidar os fundamentos da linguagem por meio de seis exercícios práticos, desenvolvendo lógica de programação, manipulação de dados e capacidade de identificar e corrigir erros.
 
-Descrição:
-Vamos receber dois dados diferentes do usuário e concatena-los em uma única string?! 
+## 📚 Exercícios
 
-O que aprenderemos?
+| Arquivo | Desafio | Conceitos praticados |
+|---|---|---|
+| [Concat_Dados.py](Concat_Dados.py) | Receber duas informações e unir os textos. | `input()`, `strip()`, concatenação |
+| [Rept_Text.py](Rept_Text.py) | Repetir um texto pelo número de vezes informado. | Strings, `int()`, multiplicação de strings |
+| [Oper_mat_simples.py](Oper_mat_simples.py) | Realizar uma das quatro operações aritméticas básicas. | `float()`, operadores, `if`, `elif`, `else` |
+| [Par_ou_impar.py](Par_ou_impar.py) | Verificar se um número inteiro é par ou ímpar. | Operador módulo `%`, condicionais |
+| [Notas_Médias.py](Notas_M%C3%A9dias.py) | Calcular a média aritmética de três notas. | Conversão de tipos, operadores, f-strings |
+| [Verf_Palíndromos.py](Verf_Pal%C3%ADndromos.py) | Verificar se uma palavra é um palíndromo. | Fatiamento `[::-1]`, comparação de strings |
 
-* Manipulação de Strings (string)
-* Concatenação
-* Entrada de dados
-* Utilização eficiente do Github Copilot
+## 🖥️ Como executar
 
-<br>
+É necessário ter o [Python 3](https://www.python.org/downloads/) instalado. Os exercícios utilizam apenas recursos nativos da linguagem.
 
-## 2 - Repetindo Textos ✏️
+1. Clone o repositório e abra a pasta que contém os exercícios.
 
-Descrição:
-Agora vamos solicitar uma string e um número inteiro como entrada. Depois teremos que retornar a string repetida o número de vezes informado. 
+   ```powershell
+   git clone https://github.com/Chrisaxl/resolvendo-codigos-py-copilot.git
+   ```
 
-O que aprenderemos?
+2. Execute o arquivo que deseja testar pelo terminal. Por exemplo:
 
-* Manipulação de Strings (string)
-* Números Inteiros (int)
-* Múltiplas repetições
-* Entrada de dados
-* Aproveitar as sugestões do Github Copilot
+   ```powershell
+   python Concat_Dados.py
+   ```
 
-<br>
+3. Digite as informações solicitadas e pressione Enter.
 
-## 3 - Operações Matemáticas Simples 📐
+## 🤖 Ferramentas utilizadas
 
-Descrição:
-Vamos solicitar como entrada dois números e depois vamos realizar uma operação simples entre eles.
+- **Python** para desenvolver e executar os algoritmos.
+- **Cursor** como ambiente de desenvolvimento.
+- **Continue, Ollama e Qwen 2.5 Coder** para sugestões de código por IA durante o estudo.
+- **ChatGPT** para auxiliar na compreensão de conceitos e na análise de erros.
+- **Git e GitHub** para versionamento e publicação.
 
-O que aprenderemos?
+## 💡 Aprendizados
 
-* Operações Matemáticas Básicas
-* Entrada de dados
-* Utilização eficiente do Github Copilot
+Durante o desenvolvimento, pratiquei a conversão de valores recebidos pelo `input()`, a execução de métodos como `strip()`, as estruturas condicionais e a manipulação de strings. Também exercitei a revisão de sugestões geradas por IA e a correção de erros de tipos em Python.
 
-<br>
+## Referência
 
-## 4 - Verificando Números Pares e Ímpares 🧮
+- [Repositório original do laboratório](https://github.com/alinealien/resolvendo-codigos-py-copilot)
+- [Documentação oficial do Python](https://docs.python.org/pt-br/3/)
 
-Descrição: Como entrada, receba um número inteiro e verifique se ele é par ou ímpar. 
-Uma dica é: Utilize condicionais para realizar a verificação e, se possível, faça uso do Github Copilot(ou outra IA) para otimizar a estrutura do código.
+---
 
-O que aprenderemos?
-* Utilização de condicionais em Python (if, else) para realizar verificações.
-* Introdução ao conceito de operador de módulo (%) para verificar se um número é par ou ímpar.
-* Exploração do uso de uma ferramenta de IA, como o Github Copilot, para otimizar a estrutura do código.
-
-
-<br>
-
-## 5 - Calculando Média de Notas 📚
-
-Descrição: Agora vamos calcular a média de três notas fornecidas na entrada do usuário. 
-Uma dica é: Utilize operadores aritméticos para realizar o cálculo da média.
-
-O que aprenderemos?
-* Uso de variáveis para armazenar dados fornecidos pelo usuário.
-* Aplicação de operadores aritméticos (+, /) para calcular a média de um conjunto de valores.
-* Prática na solicitação e manipulação de entrada do usuário.
-
-<br>
-
-## 6 - Verificando Palíndromos 🔄
-
-Descrição: Vamos testar se uma palavra é um palíndromo?! 
-Uma dica é: Utilize conceitos de manipulação de strings para inverter a palavra e comparar com a original.
-
-O que aprenderemos?
-* Manipulação de strings em Python, especialmente invertendo uma string.
-* Compreensão de como comparar a string original com sua versão invertida para determinar se é um palíndromo.
-* Introdução ao conceito de palíndromos e sua aplicação em problemas de programação.
+Desenvolvido por [Chris Axl](https://github.com/Chrisaxl) como parte da minha jornada de aprendizado em desenvolvimento de software.
